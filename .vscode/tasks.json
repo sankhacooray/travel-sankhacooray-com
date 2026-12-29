@@ -4,7 +4,7 @@
     {
       "label": "serve:travel",
       "type": "shell",
-      "command": "python3 -m http.server 4480",
+      "command": "python3 dev_server.py 4480",
       "options": { "cwd": "${workspaceFolder}" },
       "isBackground": true,
       "problemMatcher": {
